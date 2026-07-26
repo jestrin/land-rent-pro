@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment Variables and Secrets
+.env
+.env.local
+credentials.json
+backend/credentials.json
+
+# Build outputs
+dist/
+build/
+*.log
+
+# System Files
+.DS_Store
+Thumbs.db
